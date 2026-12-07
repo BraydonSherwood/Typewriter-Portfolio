@@ -1,1 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>Braydon's Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>Welcome to Braydon's Portfolio</h1>
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+        </nav>
+    </header>
 
+    <section id="about">
+        <h2>About Me</h2>
+        <img src="images/20230915_123759720_iOS.jpg" alt="Profile Picture" class="profile">
+        <p>My name is Braydon. I'm an aspiring developer. Besides spending time coding, I love gaming with my friends and playing with my dogs, Nuhla and Lola.</p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skill-item">
+            <label for="html-skill">HTML</label>
+            <progress id="html-skill" value="90" max="100"></progress> 90%
+        </div>
+        <div class="skill-item">
+            <label for="css-skill">CSS</label>
+            <progress id="css-skill" value="75" max="100"></progress> 75%
+        </div>
+        <div class="skill-item">
+            <label for="js-skill">JS</label>
+            <progress id="js-skill" value="50" max="100"></progress> 50%
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-list">
+            <details>
+                <summary>Ceasar Cipher</summary>
+                <p>A small project I built for a friend to help exchange secret messages.</p>
+                <a href="https://youtu.be/dQw4w9WgXcQ" target="_blank"> Link to project</a>
+            </details>
+            <details>
+                <summary>Rick and Morty Character Compass</summary>
+                <p>As a big fan of the show, I created a character compass.</p>
+                <a href="https://youtu.be/dQw4w9WgXcQ" target="_blank"> Link to project</a>
+            </details>
+        </div>
+    </section>
+</body>
+</html>
